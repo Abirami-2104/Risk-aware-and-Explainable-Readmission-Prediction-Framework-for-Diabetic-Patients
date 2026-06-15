@@ -91,6 +91,8 @@ SHAP
 Optuna
 Gradio
 Hugging Face
-Author
 
+Author
 Abirami S
+Msc Data Science
+Sastra Deemed University
